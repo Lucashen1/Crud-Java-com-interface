@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo6.TelasController.Tela2Controller">
+   <children>
+      <Rectangle fill="#788c9e" height="400.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="200.0" />
+      <Rectangle fill="#92a4b4" height="64.0" layoutX="200.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="603.0" />
+      <Button layoutX="20.0" layoutY="83.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="160.0" text="Registrar funcionario" AnchorPane.bottomAnchor="280.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="620.0" />
+      <Button layoutX="20.0" layoutY="141.0" mnemonicParsing="false" onAction="#abrirTerceiraTela" prefHeight="26.0" prefWidth="160.0" text="Consultar" AnchorPane.bottomAnchor="230.0" />
+      <Button layoutX="20.0" layoutY="200.0" mnemonicParsing="false" onAction="#abrirQuartaTela" prefHeight="26.0" prefWidth="160.0" text="Alterar" AnchorPane.bottomAnchor="180.0" />
+      <Button layoutX="20.0" layoutY="254.0" mnemonicParsing="false" onAction="#abrirQuintaTela" prefHeight="26.0" prefWidth="160.0" text="Excluir" AnchorPane.bottomAnchor="130.0" />
+      <ScrollPane layoutX="201.0" layoutY="64.0" prefHeight="341.0" prefWidth="603.0" AnchorPane.leftAnchor="200.0" AnchorPane.topAnchor="64.0">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="523.0" prefWidth="579.0">
+               <children>
+                  <Text fontSmoothingType="LCD" layoutX="192.0" layoutY="298.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CIDADE" wrappingWidth="159.99999999999997">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtCpf" layoutX="377.0" layoutY="72.0" prefHeight="26.0" prefWidth="160.0" promptText="ex.: 12345678900" AnchorPane.bottomAnchor="424.80000000000007" />
+                  <Text fontSmoothingType="LCD" layoutX="376.0" layoutY="64.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CPF" wrappingWidth="222.13672637939453" AnchorPane.bottomAnchor="454.95000000000005">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <Line endX="59.06329345703125" endY="72.00000762939453" fill="#e1e1e1" layoutX="117.0" layoutY="-43.0" smooth="false" startX="458.06329345703125" startY="72.00000762939453" stroke="#6e6d6d" AnchorPane.bottomAnchor="492.0" />
+                  <Text layoutX="22.0" layoutY="67.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ID" wrappingWidth="40.13672637939453" AnchorPane.bottomAnchor="451.95000000000005" AnchorPane.leftAnchor="22.0">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtNome" layoutX="111.0" layoutY="75.0" prefHeight="26.0" prefWidth="246.0" promptText="ex: Eduardo Bulgarin" AnchorPane.leftAnchor="111.0" />
+                  <TextField fx:id="idPadrao" editable="false" layoutX="22.0" layoutY="75.0" prefHeight="20.0" prefWidth="58.0" promptText="ex: 99" />
+                  <Text layoutX="111.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NOME" wrappingWidth="222.13672637939453">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtEstado" layoutX="346.0" layoutY="303.0" prefHeight="20.0" prefWidth="58.0" promptText="ex: PR" />
+                  <Text layoutX="347.0" layoutY="298.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ESTADO" wrappingWidth="184.13672637939456">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtEmail" layoutX="252.0" layoutY="136.0" prefHeight="26.0" prefWidth="200.0" promptText="ex: bulgarin@gmail.com" />
+                  <Text layoutX="28.0" layoutY="132.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TELEFONE" wrappingWidth="101.40000000000009" AnchorPane.leftAnchor="22.0">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="253.0" layoutY="131.0" strokeType="OUTSIDE" strokeWidth="0.0" text="EMAIL" wrappingWidth="160.00000000000006" AnchorPane.bottomAnchor="387.95000000000005">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <Text fill="#6e6d6d" layoutX="22.0" layoutY="34.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Informaçoes pessoais" wrappingWidth="168.13672637939453" AnchorPane.leftAnchor="22.0">
+                     <font>
+                        <Font name="Baskerville Old Face" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtTelefone" layoutX="29.0" layoutY="136.0" prefHeight="26.0" prefWidth="200.0" promptText="ex: (12) 123456789" AnchorPane.leftAnchor="22.0" />
+                  <Text fill="#6e6d6d" layoutX="22.0" layoutY="203.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Endereço" wrappingWidth="168.13672637939453" AnchorPane.leftAnchor="22.0">
+                     <font>
+                        <Font name="Baskerville Old Face" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtLogradouro" layoutX="22.0" layoutY="241.0" prefHeight="26.0" prefWidth="246.0" promptText="ex: Rua Pitanga" />
+                  <Line endX="59.06329345703125" endY="70.0" fill="#e1e1e1" layoutX="35.0" layoutY="128.0" smooth="false" startX="536.4194946289062" startY="70.0" stroke="#6e6d6d" />
+                  <TextField fx:id="txtBairro" layoutX="303.0" layoutY="241.0" prefHeight="26.0" prefWidth="131.0" promptText="ex: Av. Brasil" />
+                  <Text layoutX="22.0" layoutY="389.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CARGO" wrappingWidth="222.13672637939453">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <Text fontSmoothingType="LCD" layoutX="302.0" layoutY="237.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BAIRRO" wrappingWidth="222.13672637939453">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtNumero" layoutX="458.0" layoutY="241.0" prefHeight="26.0" prefWidth="80.0" promptText="ex: 99" />
+                  <Text layoutX="461.0" layoutY="237.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NUMERO" wrappingWidth="74.13672637939453">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtCEP" layoutX="22.0" layoutY="302.0" prefHeight="26.0" prefWidth="131.0" promptText="ex: 12345678" />
+                  <Text fontSmoothingType="LCD" layoutX="22.0" layoutY="297.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CEP" wrappingWidth="130.13672637939453">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <TextField fx:id="txtCidade" layoutX="192.0" layoutY="303.0" prefHeight="26.0" prefWidth="131.0" promptText="ex: Maringa" />
+                  <Text fill="#6e6d6d" layoutX="22.0" layoutY="362.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Profissional" wrappingWidth="168.13672637939453">
+                     <font>
+                        <Font name="Baskerville Old Face" size="17.0" />
+                     </font>
+                  </Text>
+                  <Line endX="59.06329345703125" endY="70.0" fill="#e1e1e1" layoutX="35.0" layoutY="287.0" smooth="false" startX="523.1561889648438" startY="70.00003051757812" stroke="#6e6d6d" AnchorPane.leftAnchor="105.0" />
+                  <ChoiceBox fx:id="choiceCargo" layoutX="22.0" layoutY="393.0" prefHeight="26.0" prefWidth="160.0" />
+                  <Text layoutX="22.0" layoutY="237.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LOGRADOURO" wrappingWidth="222.13672637939453">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <Text layoutX="221.0" layoutY="389.0" strokeType="OUTSIDE" strokeWidth="0.0" text="SETOR" wrappingWidth="222.13672637939453">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <ChoiceBox fx:id="choiceSetor" layoutX="221.0" layoutY="393.0" prefHeight="26.0" prefWidth="121.0" />
+                  <DatePicker fx:id="dataAdmissao" layoutX="369.0" layoutY="393.0" prefHeight="26.0" prefWidth="167.0" />
+                  <Text layoutX="369.0" layoutY="389.0" strokeType="OUTSIDE" strokeWidth="0.0" text="DATA DE ADMISSÃO" wrappingWidth="222.13672637939453">
+                     <font>
+                        <Font name="Calibri" size="17.0" />
+                     </font>
+                  </Text>
+                  <Button fx:id="botaoRegistro" layoutX="396.0" layoutY="461.0" mnemonicParsing="false" onAction="#cadastrarFuncionario" prefHeight="26.0" prefWidth="141.0" text="REGISTRAR" />
+               </children></AnchorPane>
+        </content>
+      </ScrollPane>
+      <Text fill="WHITE" layoutX="220.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Registrar funcionario" wrappingWidth="211.13672637939453">
+         <font>
+            <Font name="Calibri Bold" size="24.0" />
+         </font>
+      </Text>
+      <Button layoutX="96.0" layoutY="351.0" mnemonicParsing="false" onAction="#fecharAPP" prefHeight="26.0" prefWidth="85.0" text="Sair" AnchorPane.bottomAnchor="22.0" AnchorPane.leftAnchor="96.0" />
+   </children>
+</AnchorPane>

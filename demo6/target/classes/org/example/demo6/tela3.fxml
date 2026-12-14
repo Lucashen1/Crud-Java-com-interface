@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo6.TelasController.Tela3Controller">
+   <children>
+      <Rectangle fill="#788c9e" height="400.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="200.0" />
+      <Rectangle fill="#92a4b4" height="64.0" layoutX="200.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="603.0" />
+      <Button layoutX="20.0" layoutY="83.0" mnemonicParsing="false" onAction="#abrirSegundaTela" prefHeight="26.0" prefWidth="160.0" text="Registrar funcionario" AnchorPane.bottomAnchor="280.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="620.0" />
+      <Button layoutX="20.0" layoutY="141.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="160.0" text="Consultar" AnchorPane.bottomAnchor="230.0" AnchorPane.leftAnchor="20.0" />
+      <Button layoutX="20.0" layoutY="200.0" mnemonicParsing="false" onAction="#abrirQuartaTela" prefHeight="26.0" prefWidth="160.0" text="Alterar" AnchorPane.bottomAnchor="180.0" />
+      <Button layoutX="20.0" layoutY="254.0" mnemonicParsing="false" onAction="#abrirQuintaTela" prefHeight="26.0" prefWidth="160.0" text="Excluir" AnchorPane.bottomAnchor="130.0" />
+      <Button layoutX="95.0" layoutY="343.0" mnemonicParsing="false" onAction="#fecharAPP" prefHeight="26.0" prefWidth="85.0" text="Sair" AnchorPane.bottomAnchor="22.0" AnchorPane.leftAnchor="96.0" />
+      <TextField fx:id="txtID" layoutX="213.0" layoutY="107.0" prefHeight="26.0" prefWidth="50.0" promptText="ex: 99" />
+      <Text layoutX="213.0" layoutY="98.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ID" wrappingWidth="57.13671875">
+         <font>
+            <Font name="Arial" size="15.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtNome" layoutX="293.0" layoutY="107.0" prefHeight="26.0" prefWidth="214.0" promptText="ex: Lucas" />
+      <Text layoutX="293.0" layoutY="98.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Nome" wrappingWidth="57.13671875">
+         <font>
+            <Font name="Arial" size="15.0" />
+         </font>
+      </Text>
+      <Button fx:id="botaoPesquisa" layoutX="535.0" layoutY="107.0" mnemonicParsing="false" onAction="#procuraFuncionario" prefHeight="26.0" prefWidth="67.0" text="Pesquisar" />
+      <Text fill="WHITE" layoutX="209.0" layoutY="52.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Consultar funcionario" wrappingWidth="245.13672637939453" AnchorPane.leftAnchor="220.0" AnchorPane.topAnchor="24.0">
+         <font>
+            <Font name="Calibri Bold" size="24.0" />
+         </font>
+      </Text>
+      <TableView fx:id="TabelaFuncionarios" layoutX="217.0" layoutY="170.0" prefHeight="208.0" prefWidth="568.0">
+        <columns>
+          <TableColumn fx:id="colunaID" prefWidth="45.20001220703125" text="ID" />
+          <TableColumn fx:id="colunaNome" prefWidth="211.20001220703125" text="NOME" />
+            <TableColumn fx:id="colunaFuncao" prefWidth="118.0" text="FUNÇÃO" />
+            <TableColumn fx:id="colunaSetor" prefWidth="99.4000244140625" text="SETOR" />
+            <TableColumn fx:id="colunaAcesso" prefWidth="91.79998779296875" text="ACESSO" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

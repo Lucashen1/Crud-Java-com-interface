@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo6.TelasController.HelloController">
+   <children>
+      <Rectangle fill="#788c9e" height="400.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="200.0" />
+      <Rectangle fill="#92a4b4" height="64.0" layoutX="200.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="603.0" />
+      <Button layoutX="20.0" layoutY="83.0" mnemonicParsing="false" onAction="#abrirSegundaTela" prefHeight="26.0" prefWidth="160.0" text="Registrar funcionario" AnchorPane.bottomAnchor="280.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="620.0" />
+      <Button layoutX="20.0" layoutY="141.0" mnemonicParsing="false" onAction="#abrirTerceiraTela" prefHeight="26.0" prefWidth="160.0" text="Consultar" AnchorPane.bottomAnchor="230.0" AnchorPane.leftAnchor="20.0" />
+      <Button layoutX="20.0" layoutY="200.0" mnemonicParsing="false" onAction="#abrirQuartaTela" prefHeight="26.0" prefWidth="160.0" text="Alterar" AnchorPane.bottomAnchor="180.0" />
+      <Button layoutX="20.0" layoutY="254.0" mnemonicParsing="false" onAction="#abrirQuintaTela" prefHeight="26.0" prefWidth="160.0" text="Excluir" AnchorPane.bottomAnchor="130.0" />
+      <Button layoutX="95.0" layoutY="343.0" mnemonicParsing="false" onAction="#fecharAPP" prefHeight="26.0" prefWidth="85.0" text="Sair" AnchorPane.bottomAnchor="22.0" AnchorPane.leftAnchor="96.0" />
+   </children>
+</AnchorPane>
